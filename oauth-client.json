@@ -12,5 +12,6 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "openid offline_access"
+  "scope": "openid offline_access",
+  "application_type": "native"
 }
